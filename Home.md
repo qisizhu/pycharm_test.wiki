@@ -3,8 +3,8 @@
 学校信息------school_info
 城市信息------city_info
 
-****1、	公司属性：****
-**1）	公司基础信息：**
+# 1、	公司属性：
+## 1）	公司基础信息：
 a.	公司全称
 b.	企业性质
 c.	公司网站
@@ -31,6 +31,7 @@ b.	标题
 c.	简介
 
 **公司信息存储结构，以及各字段含义**
+···python
 "full_name": ""             # 公司全称，如：山景科创网络技术（北京）有限公司
 "itjuzi_url":               # it桔子网址
 "lagou_url":                # 拉钩网址
@@ -44,7 +45,8 @@ c.	简介
 "company_scale": "",        # 公司规模，如：2000人以上
 "company_investment": "",   # 公司轮次，如：A轮
 "company_introduce": ""     # 公司介绍，如：赶集网是一个分类信息和O2O生活服务网站，。。。
-
+···
+···python
 # list(公司管理信息)
 "members_info": [],
 # "members_info": {
@@ -77,7 +79,7 @@ c.	简介
 #     "milestones_title": “”,     # 里程碑事件title，如：百度文学正式成立
 #     "milestones_introduce": “”  # 里程碑事件介绍，如：
 # }
- 
+···
 # 2、	学校属性
 1)	学校名称
 2)	学校所在地id
