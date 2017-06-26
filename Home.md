@@ -1,4 +1,4 @@
-以下数据均存储于92.168.11.187的mysql中\<br>
+以下数据均存储于92.168.11.187的mysql中<\br>
 公司信息------company_info\<br>
 学校信息------school_info\<br>
 城市信息------city_info\<br>
